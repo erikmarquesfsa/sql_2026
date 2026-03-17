@@ -1,0 +1,10 @@
+1 - Liste todos os clientes cadastrados.
+2 - Liste todos os produtos do tipo "Flor".
+3 - Mostre os pedidos realizados pela cliente "Ana Souza".
+4 - Liste os produtos que possuem estoque menor que 50 unidades.
+5 - Mostre o nome do cliente e a data de cada pedido realizado.
+6 - Liste os produtos comprados no pedido de ID 1.
+7 - Mostre o valor total vendido em cada pedido.
+8 - Liste os clientes que já realizaram mais de um pedido.
+9 - Mostre o total de vendas (soma dos pedidos).
+10 - Mostre qual produto foi mais vendido (maior quantidade total).

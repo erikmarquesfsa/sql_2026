@@ -1,0 +1,10 @@
+1 - Liste todos os livros cadastrados com suas categorias.
+2 - Mostre o título dos livros e o nome dos seus autores.
+3 - Liste todos os autores e os livros que eles escreveram.
+4 - Exiba os livros publicados após o ano de 2018.
+5 - Mostre quantos livros existem em cada categoria.
+6 - Liste os livros que possuem mais de um autor.
+7 - Exiba o nome dos autores que escreveram livros da categoria "Tecnologia".
+8 - Mostre o título do livro, editora e nome da categoria.
+9 - Liste os autores que não possuem livros cadastrados.
+10 - Exiba a quantidade de livros por autor.
