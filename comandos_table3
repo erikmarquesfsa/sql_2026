@@ -1,0 +1,36 @@
+CREATE DATABASE biblio;
+USE biblio;
+
+-- Tabela de Categorias
+CREATE TABLE categoria (
+    id_categoria INT PRIMARY KEY,
+    descricao VARCHAR(100) NOT NULL
+);
+
+-- Tabela de Livros
+CREATE TABLE livros (
+    isbn VARCHAR(20) PRIMARY KEY,
+    titulo VARCHAR(150) NOT NULL,
+    ano INT,
+    editora VARCHAR(100),
+    id_categoria INT,
+    FOREIGN KEY (id_categoria) REFERENCES categoria(id_categoria)
+);
+
+-- Tabela de Autores
+CREATE TABLE autor (
+    id_autor INT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    nacionalidade VARCHAR(50)
+);
+
+-- Tabela de relacionamento N:N (Livro x Autor)
+CREATE TABLE livro_autor (
+    isbn VARCHAR(20),
+    id_autor INT,
+    PRIMARY KEY (isbn, id_autor),
+    FOREIGN KEY (isbn) REFERENCES livros(isbn),
+    FOREIGN KEY (id_autor) REFERENCES autor(id_autor)
+);
+
+
